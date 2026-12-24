@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 4 | Tier 1 | 15.03h | 10 |
+| Week 4 | Tier 1 | 15.53h | 10 |
 
 ## Contents
 
@@ -113,9 +113,10 @@ I started by binding the 90° pinheaders on the DS3231, and I then I moved onto 
 
 ### 2026-12-24: ![image](https://halflife.hackclub-assets.com/sessions/Cje65dTwYzJMER3ofeUMaFqZvNMn75Ry/3a75b75ad20d274699f27d65fb5e43cfe458516990bc5951e01c46b25b6e6648.png)
 
-**2h**
+**2.5h**
 
 ![image](https://halflife.hackclub-assets.com/sessions/Cje65dTwYzJMER3ofeUMaFqZvNMn75Ry/3a75b75ad20d274699f27d65fb5e43cfe458516990bc5951e01c46b25b6e6648.png)
 ![image](https://halflife.hackclub-assets.com/sessions/Cje65dTwYzJMER3ofeUMaFqZvNMn75Ry/d751a0f1d80b545825daaa7b0047b1b1457ffd75235a48db75517b84771847c7.png)
 ![image](https://halflife.hackclub-assets.com/sessions/Cje65dTwYzJMER3ofeUMaFqZvNMn75Ry/fbba678c529de137dd9b78323322211a776938eb317a7d7dcdcf01abb43b382b.png)
-To day I soldered the rest of the RGB lights as well as the capacitors to go along with them. I soldered one pin of the WS2812B, then applied solder onto the iron and stuck onto the remaining pins to form a joint. I also finished the logic level shifter section, which was just the level shifter chip, a decoupling capacitor and a resistor.
+To day I soldered the rest of the RGB lights as well as the capacitors to go along with them. I soldered one pin of the WS2812B, then applied solder onto the iron and stuck onto the remaining pins to form a joint. This surprisingly took a very long time as the the pins of the lights were underneath the body, and I may have fried a couple of them as the iron kept melting through the white housings.
+ I also finished the logic level shifter section, which was just the level shifter chip, a decoupling capacitor and a resistor.
